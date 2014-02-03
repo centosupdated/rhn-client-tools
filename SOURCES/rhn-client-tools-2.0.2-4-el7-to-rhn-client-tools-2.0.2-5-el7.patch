@@ -1,24 +1,22 @@
 diff --git a/rhn-client-tools.spec b/rhn-client-tools.spec
-index f9dcfb0..ba5f0a0 100644
+index 365ad8a..6beeb98 100644
 --- a/rhn-client-tools.spec
 +++ b/rhn-client-tools.spec
 @@ -5,7 +5,7 @@ Source0: https://fedorahosted.org/releases/s/p/spacewalk/%{name}-%{version}.tar.
  URL:     https://fedorahosted.org/spacewalk
  Name: rhn-client-tools
- Version: 2.0.1
+ Version: 2.0.2
 -Release: 4%{?dist}
 +Release: 5%{?dist}
  BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
  BuildArch: noarch
  %if 0%{?suse_version}
-@@ -357,8 +357,8 @@ make -f Makefile.rhn-client-tools test
+@@ -361,7 +361,7 @@ make -f Makefile.rhn-client-tools test
  %endif
  
  %changelog
--* Wed Oct 09 2013 Milan Zazrivec <mzazrivec@redhat.com> 2.0.1-4
--- Resolves: #1017249 - string polish
-+* Wed Oct 09 2013 Milan Zazrivec <mzazrivec@redhat.com> 2.0.1-5
-+- Resolves: #914810 - string polish
+-* Mon Feb 03 2014 Milan Zazrivec <mzazrivec@redhat.com> 2.0.2-4
++* Mon Feb 03 2014 Milan Zazrivec <mzazrivec@redhat.com> 2.0.2-5
+ - Resolves: #1060240 - new information icon in gnome3
  
- * Wed Sep 11 2013 Stephen Herr <sherr@redhat.com> 2.0.1-3
- - Resolves: #988839 - rhn-client-tools can get the variant information from the
+ * Thu Dec 12 2013 Milan Zazrivec <mzazrivec@redhat.com> 2.0.2-3

@@ -2,13 +2,14 @@ Summary: Support programs and libraries for Red Hat Satellite or Spacewalk
 License: GPLv2
 Group: System Environment/Base
 Source0: https://fedorahosted.org/releases/s/p/spacewalk/%{name}-%{version}.tar.gz
-Patch0: rhn-client-tools-2.0.1-1-to-rhn-client-tools-2.0.1-2-el7.patch
-Patch1: rhn-client-tools-2.0.1-2-el7-to-rhn-client-tools-2.0.1-3-el7.patch
-Patch2: rhn-client-tools-2.0.1-3-el7-to-rhn-client-tools-2.0.1-4-el7.patch
-Patch3: rhn-client-tools-2.0.1-4-el7-to-rhn-client-tools-2.0.1-5-el7.patch
+Patch0: rhn-client-tools-2.0.2-1-to-rhn-client-tools-2.0.2-1-el7.patch
+Patch1: rhn-client-tools-2.0.2-1-el7-to-rhn-client-tools-2.0.2-2-el7.patch
+Patch2: rhn-client-tools-2.0.2-2-el7-to-rhn-client-tools-2.0.2-3-el7.patch
+Patch3: rhn-client-tools-2.0.2-3-el7-to-rhn-client-tools-2.0.2-4-el7.patch
+Patch4: rhn-client-tools-2.0.2-4-el7-to-rhn-client-tools-2.0.2-5-el7.patch
 URL:     https://fedorahosted.org/spacewalk
 Name: rhn-client-tools
-Version: 2.0.1
+Version: 2.0.2
 Release: 5%{?dist}
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
 BuildArch: noarch
@@ -138,6 +139,7 @@ registering a system with a Red Hat Satellite or Spacewalk server.
 %patch1 -p1
 %patch2 -p1
 %patch3 -p1
+%patch4 -p1
 
 %build
 make -f Makefile.rhn-client-tools
@@ -321,6 +323,10 @@ make -f Makefile.rhn-client-tools test
 %{_datadir}/icons/hicolor/24x24/apps/up2date.png
 %{_datadir}/icons/hicolor/32x32/apps/up2date.png
 %{_datadir}/icons/hicolor/48x48/apps/up2date.png
+%if 0%{?rhel} > 6 || 0%{?fedora} > 17
+%{_datadir}/icons/hicolor/22x22/apps/up2date.png
+%{_datadir}/icons/hicolor/256x256/apps/up2date.png
+%endif
 %{_datadir}/applications/rhn_register.desktop
 
 %if 0%{?rhel} > 0 && 0%{?rhel} < 6
@@ -365,6 +371,25 @@ make -f Makefile.rhn-client-tools test
 %endif
 
 %changelog
+* Mon Feb 03 2014 Milan Zazrivec <mzazrivec@redhat.com> 2.0.2-5
+- Resolves: #1060240 - new information icon in gnome3
+
+* Thu Dec 12 2013 Milan Zazrivec <mzazrivec@redhat.com> 2.0.2-3
+- Resolves: #1040527 - change registration icon name
+
+* Thu Dec 12 2013 Milan Zazrivec <mzazrivec@redhat.com> 2.0.2-2
+- Related: #1038694 - remove text from registration screen
+- Resolves: #1038694 - new error icon in gnome
+
+* Mon Dec 09 2013 Milan Zazrivec <mzazrivec@redhat.com> 2.0.2-1
+- Resolves: #1037778 - new registration icons
+
+* Wed Nov 27 2013 Milan Zazrivec <mzazrivec@redhat.com> 2.0.1-7
+- Resolves: #1034221 - run TUI registration when executed from setuptool
+
+* Thu Nov 21 2013 Milan Zazrivec <mzazrivec@redhat.com> 2.0.1-6
+- Resolves: #1032928 - fix module import error
+
 * Wed Oct 09 2013 Milan Zazrivec <mzazrivec@redhat.com> 2.0.1-5
 - Resolves: #914810 - string polish
 
