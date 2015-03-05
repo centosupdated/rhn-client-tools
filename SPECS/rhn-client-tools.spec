@@ -7,10 +7,11 @@ Patch1: rhn-client-tools-2.0.2-1-el7-to-rhn-client-tools-2.0.2-2-el7.patch
 Patch2: rhn-client-tools-2.0.2-2-el7-to-rhn-client-tools-2.0.2-3-el7.patch
 Patch3: rhn-client-tools-2.0.2-3-el7-to-rhn-client-tools-2.0.2-4-el7.patch
 Patch4: rhn-client-tools-2.0.2-4-el7-to-rhn-client-tools-2.0.2-5-el7.patch
+Patch5: rhn-client-tools-2.0.2-5-el7-to-rhn-client-tools-2.0.2-6-el7.patch
 URL:     https://fedorahosted.org/spacewalk
 Name: rhn-client-tools
 Version: 2.0.2
-Release: 5%{?dist}
+Release: 6%{?dist}
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
 BuildArch: noarch
 %if 0%{?suse_version}
@@ -140,6 +141,7 @@ registering a system with a Red Hat Satellite or Spacewalk server.
 %patch2 -p1
 %patch3 -p1
 %patch4 -p1
+%patch5 -p1
 
 %build
 make -f Makefile.rhn-client-tools
@@ -371,6 +373,9 @@ make -f Makefile.rhn-client-tools test
 %endif
 
 %changelog
+* Wed Sep 17 2014 Stephen Herr <sherr@redhat.com> 2.0.2-6
+- allow unicode characters in proxy username / password (mzazrivec@redhat.com)
+
 * Mon Feb 03 2014 Milan Zazrivec <mzazrivec@redhat.com> 2.0.2-5
 - Resolves: #1060240 - new information icon in gnome3
 
