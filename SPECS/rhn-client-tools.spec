@@ -1,4 +1,4 @@
-Summary: Support programs and libraries for Red Hat Satellite or Spacewalk
+Summary: Support programs and libraries for Red Hat Satellite
 License: GPLv2
 Group: System Environment/Base
 Source0: https://fedorahosted.org/releases/s/p/spacewalk/%{name}-%{version}.tar.gz
@@ -8,10 +8,12 @@ Patch2: rhn-client-tools-2.0.2-2-el7-to-rhn-client-tools-2.0.2-3-el7.patch
 Patch3: rhn-client-tools-2.0.2-3-el7-to-rhn-client-tools-2.0.2-4-el7.patch
 Patch4: rhn-client-tools-2.0.2-4-el7-to-rhn-client-tools-2.0.2-5-el7.patch
 Patch5: rhn-client-tools-2.0.2-5-el7-to-rhn-client-tools-2.0.2-6-el7.patch
+Patch6: rhn-client-tools-2.0.2-6-el7-to-rhn-client-tools-2.0.2-7-el7.patch
+Patch7: rhn-client-tools-2.0.2-7-el7-to-rhn-client-tools-2.0.2-8-el7.patch
 URL:     https://fedorahosted.org/spacewalk
 Name: rhn-client-tools
 Version: 2.0.2
-Release: 6%{?dist}
+Release: 8%{?dist}
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
 BuildArch: noarch
 %if 0%{?suse_version}
@@ -79,7 +81,7 @@ BuildRequires: rpm-python
 
 %description
 Red Hat Satellite Client Tools provides programs and libraries to allow your
-system to receive software updates from Red Hat Satellite or Spacewalk.
+system to receive software updates from Red Hat Satellite.
 
 %package -n rhn-check
 Summary: Check for RHN actions
@@ -92,11 +94,11 @@ Requires: yum-rhn-plugin >= 1.6.4-1
 %endif
 
 %description -n rhn-check
-rhn-check polls a Red Hat Satelliteor Spacewalk server to find and execute 
+rhn-check polls a Red Hat Satellite server to find and execute 
 scheduled actions.
 
 %package -n rhn-setup
-Summary: Configure and register an RHN/Spacewalk client
+Summary: Configure and register an Red Hat Satellite client
 Group: System Environment/Base
 Requires: usermode >= 1.36
 Requires: %{name} = %{version}-%{release}
@@ -110,10 +112,10 @@ Requires: newt-python
 
 %description -n rhn-setup
 rhn-setup contains programs and utilities to configure a system to use
-Red Hat Satellite or Spacewalk, and to register a system with a Red Hat Satellite or Spacewalk server.
+Red Hat Satellite and to register a system with a Red Hat Satellite server.
 
 %package -n rhn-setup-gnome
-Summary: A GUI interface for RHN/Spacewalk Registration
+Summary: A GUI interface for Red Hat Satellite Registration
 Group: System Environment/Base
 Requires: %{name} = %{version}-%{release}
 Requires: rhn-setup = %{version}-%{release}
@@ -131,7 +133,7 @@ Requires: liberation-sans-fonts
 
 %description -n rhn-setup-gnome
 rhn-setup-gnome contains a GTK+ graphical interface for configuring and
-registering a system with a Red Hat Satellite or Spacewalk server.
+registering a system with a Red Hat Satellite server.
 
 
 %prep
@@ -142,6 +144,8 @@ registering a system with a Red Hat Satellite or Spacewalk server.
 %patch3 -p1
 %patch4 -p1
 %patch5 -p1
+%patch6 -p1
+%patch7 -p1
 
 %build
 make -f Makefile.rhn-client-tools
@@ -373,6 +377,15 @@ make -f Makefile.rhn-client-tools test
 %endif
 
 %changelog
+* Fri Jul 22 2016 Tomas Kasparek <tkasparek@redhat.com> 2.0.2-8
+- Resolves: #1313607 - update strings for RHEL 7.3 (tkasparek@redhat.com)
+
+* Mon Jun 06 2016 Tomas Kasparek <tkasparek@redhat.com> 2.0.2-7
+- Resolves: #1262780 - alow to use existing rpcServer when creating RhnServer
+  (jdobes@redhat.com)
+- Resolves: #1292036 - don't mention Spacewalk in rhn-client-tools
+  (tkasparek@redhat.com)
+
 * Wed Sep 17 2014 Stephen Herr <sherr@redhat.com> 2.0.2-6
 - allow unicode characters in proxy username / password (mzazrivec@redhat.com)
 
