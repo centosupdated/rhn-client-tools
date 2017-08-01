@@ -10,10 +10,19 @@ Patch4: rhn-client-tools-2.0.2-4-el7-to-rhn-client-tools-2.0.2-5-el7.patch
 Patch5: rhn-client-tools-2.0.2-5-el7-to-rhn-client-tools-2.0.2-6-el7.patch
 Patch6: rhn-client-tools-2.0.2-6-el7-to-rhn-client-tools-2.0.2-7-el7.patch
 Patch7: rhn-client-tools-2.0.2-7-el7-to-rhn-client-tools-2.0.2-8-el7.patch
+Patch8: rhn-client-tools-2.0.2-8-el7-to-rhn-client-tools-2.0.2-9-el7.patch
+Patch9: rhn-client-tools-2.0.2-9-el7-to-rhn-client-tools-2.0.2-10-el7.patch
+Patch10: rhn-client-tools-2.0.2-10-el7-to-rhn-client-tools-2.0.2-11-el7.patch
+Patch11: rhn-client-tools-2.0.2-11-el7-to-rhn-client-tools-2.0.2-12-el7.patch
+Patch12: rhn-client-tools-2.0.2-12-el7-to-rhn-client-tools-2.0.2-13-el7.patch
+Patch13: rhn-client-tools-2.0.2-13-el7-to-rhn-client-tools-2.0.2-14-el7.patch
+Patch14: rhn-client-tools-2.0.2-14-el7-to-rhn-client-tools-2.0.2-15-el7.patch
+Patch15: rhn-client-tools-2.0.2-15-el7-to-rhn-client-tools-2.0.2-16-el7.patch
+Patch16: rhn-client-tools-2.0.2-16-el7-to-rhn-client-tools-2.0.2-17-el7.patch
 URL:     https://fedorahosted.org/spacewalk
 Name: rhn-client-tools
 Version: 2.0.2
-Release: 8%{?dist}
+Release: 17%{?dist}
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
 BuildArch: noarch
 %if 0%{?suse_version}
@@ -146,6 +155,15 @@ registering a system with a Red Hat Satellite server.
 %patch5 -p1
 %patch6 -p1
 %patch7 -p1
+%patch8 -p1
+%patch9 -p1
+%patch10 -p1
+%patch11 -p1
+%patch12 -p1
+%patch13 -p1
+%patch14 -p1
+%patch15 -p1
+%patch16 -p1
 
 %build
 make -f Makefile.rhn-client-tools
@@ -377,6 +395,44 @@ make -f Makefile.rhn-client-tools test
 %endif
 
 %changelog
+* Fri Jun 30 2017 Tomas Lestach <tlestach@redhat.com> 2.0.2-17
+- Reverts: bz 1415742 - rhn-search traceback - immediateTrigger-server exists with certain identification" (michael.mraka@redhat.com)
+
+* Thu Jun 29 2017 Gennadii Altukhov <galt@redhat.com> 2.0.2-16
+- Resolves: #1415742 - rhn-search traceback - immediateTrigger-server exists
+  with certain identification1415742 - rhn-search traceback - immediateTrigger-
+  server exists with certain identification (eherget@redhat.com)
+
+* Thu Jun 29 2017 Gennadii Altukhov <galt@redhat.com> 2.0.2-15
+- Related: #1378903 - fix keywords in a changelog1378903 - fix keywords in a
+  changelog (galt@redhat.com)
+
+* Wed Jun 28 2017 Gennadii Altukhov <grinrag@gmail.com> 2.0.2-14
+- Related: #1378903 - fixed BZ ID in a changelog1378903 - fixed BZ ID in a
+  changelog (grinrag@gmail.com)
+
+* Wed Jun 28 2017 Gennadii Altukhov <grinrag@gmail.com> 2.0.2-13
+- Related: #1378903 - uptime report: respect xmlrpc's integer limits1378903 -
+  uptime report: respect xmlrpc's integer limits (grinrag@gmail.com)
+
+* Wed Jun 28 2017 Gennadii Altukhov <grinrag@gmail.com> 2.0.2-12
+- Resolves: #1378903 - uptime report: respect xmlrpc's integer limits994531 -
+  uptime report: respect xmlrpc's integer limits (mzazrivec@redhat.com)
+
+* Mon Apr 24 2017 Tomas Kasparek <tkasparek@redhat.com> 2.0.2-11
+- Resolves: #1444764 - sgmlop module might not be available on RHEL 7
+  (tkasparek@redhat.com)
+- Resolves: #1439139 - fix import error (tkasparek@redhat.com)
+
+* Wed Apr 05 2017 Tomas Kasparek <tkasparek@redhat.com> 2.0.2-10
+- Resolves: #1439139 - remove malicious import (tkasparek@redhat.com)
+
+* Mon Mar 06 2017 Gennadii Altukhov <galt@redhat.com> 2.0.2-9
+- Resolves: #1371871 - fix UnicodeDecodeError when running rhnreg_ks with a
+  different locale than en_US (galt@redhat.com)
+- fix except to be compatible with Python 2.4 (galt@redhat.com)
+- 1260527,1409570 - Reboot loop - rhn_check, rhnsd (jdostal@redhat.com)
+
 * Fri Jul 22 2016 Tomas Kasparek <tkasparek@redhat.com> 2.0.2-8
 - Resolves: #1313607 - update strings for RHEL 7.3 (tkasparek@redhat.com)
 

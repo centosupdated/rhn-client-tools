@@ -1,0 +1,31 @@
+diff --git a/rhn-client-tools.spec b/rhn-client-tools.spec
+index fa85424..f5d82ff 100644
+--- a/rhn-client-tools.spec
++++ b/rhn-client-tools.spec
+@@ -5,7 +5,7 @@ Source0: https://fedorahosted.org/releases/s/p/spacewalk/%{name}-%{version}.tar.
+ URL:     https://fedorahosted.org/spacewalk
+ Name: rhn-client-tools
+ Version: 2.0.2
+-Release: 13%{?dist}
++Release: 14%{?dist}
+ BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
+ BuildArch: noarch
+ %if 0%{?suse_version}
+@@ -361,12 +361,16 @@ make -f Makefile.rhn-client-tools test
+ %endif
+ 
+ %changelog
++* Wed Jun 28 2017 Gennadii Altukhov <grinrag@gmail.com> 2.0.2-14
++- Resolves: #1378903 - fixed BZ ID in a changelog1378903 - fixed BZ ID in a
++  changelog (grinrag@gmail.com)
++
+ * Wed Jun 28 2017 Gennadii Altukhov <grinrag@gmail.com> 2.0.2-13
+ - Resolves: #1378903 - uptime report: respect xmlrpc's integer limits1378903 -
+   uptime report: respect xmlrpc's integer limits (grinrag@gmail.com)
+ 
+ * Wed Jun 28 2017 Gennadii Altukhov <grinrag@gmail.com> 2.0.2-12
+-- Resolves: #994531 - uptime report: respect xmlrpc's integer limits994531 -
++- Resolves: #1378903 - uptime report: respect xmlrpc's integer limits994531 -
+   uptime report: respect xmlrpc's integer limits (mzazrivec@redhat.com)
+ 
+ * Mon Apr 24 2017 Tomas Kasparek <tkasparek@redhat.com> 2.0.2-11
