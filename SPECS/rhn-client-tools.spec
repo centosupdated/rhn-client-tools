@@ -1,7 +1,7 @@
 Summary: Support programs and libraries for Red Hat Satellite
 License: GPLv2
 Group: System Environment/Base
-Source0: https://fedorahosted.org/releases/s/p/spacewalk/%{name}-%{version}.tar.gz
+Source0: https://github.com/spacewalkproject/spacewalk/archive/%{name}-%{version}.tar.gz
 Patch0: rhn-client-tools-2.0.2-1-to-rhn-client-tools-2.0.2-1-el7.patch
 Patch1: rhn-client-tools-2.0.2-1-el7-to-rhn-client-tools-2.0.2-2-el7.patch
 Patch2: rhn-client-tools-2.0.2-2-el7-to-rhn-client-tools-2.0.2-3-el7.patch
@@ -19,10 +19,14 @@ Patch13: rhn-client-tools-2.0.2-13-el7-to-rhn-client-tools-2.0.2-14-el7.patch
 Patch14: rhn-client-tools-2.0.2-14-el7-to-rhn-client-tools-2.0.2-15-el7.patch
 Patch15: rhn-client-tools-2.0.2-15-el7-to-rhn-client-tools-2.0.2-16-el7.patch
 Patch16: rhn-client-tools-2.0.2-16-el7-to-rhn-client-tools-2.0.2-17-el7.patch
-URL:     https://fedorahosted.org/spacewalk
+Patch17: rhn-client-tools-2.0.2-17-el7-to-rhn-client-tools-2.0.2-18-el7.patch
+Patch18: rhn-client-tools-2.0.2-18-el7-to-rhn-client-tools-2.0.2-19-el7.patch
+Patch19: rhn-client-tools-2.0.2-19-el7-to-rhn-client-tools-2.0.2-20-el7.patch
+Patch20: rhn-client-tools-2.0.2-20-el7-to-rhn-client-tools-2.0.2-21-el7.patch
+URL:     https://github.com/spacewalkproject/spacewalk
 Name: rhn-client-tools
 Version: 2.0.2
-Release: 17%{?dist}
+Release: 21%{?dist}
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
 BuildArch: noarch
 %if 0%{?suse_version}
@@ -164,6 +168,10 @@ registering a system with a Red Hat Satellite server.
 %patch14 -p1
 %patch15 -p1
 %patch16 -p1
+%patch17 -p1
+%patch18 -p1
+%patch19 -p1
+%patch20 -p1
 
 %build
 make -f Makefile.rhn-client-tools
@@ -395,6 +403,24 @@ make -f Makefile.rhn-client-tools test
 %endif
 
 %changelog
+* Fri Dec 08 2017 Tomas Kasparek <tkasparek@redhat.com> 2.0.2-21
+- Resolves: #1430298 - fix warning: numeric expression expected (got ")
+  (pstudeni@redhat.com)
+
+* Thu Oct 19 2017 Tomas Kasparek <tkasparek@redhat.com> 2.0.2-20
+- Resolves: #1502412 - upstream project has migrated to github
+  (tkasparek@redhat.com)
+
+* Mon Oct 09 2017 Tomas Kasparek <tkasparek@redhat.com> 2.0.2-19
+- Related: #1494389 - detect if action has been picked up for 2nd time
+  (tkasparek@redhat.com)
+- Resolves: #1494389 - revert previous reboot loop changes
+  (tkasparek@redhat.com)
+
+* Thu Sep 21 2017 Tomas Kasparek <tkasparek@redhat.com> 2.0.2-18
+- Resolves: #1430298 - rhnreg_ks man page missing documentation for some
+  options (ogajduse@redhat.com)
+
 * Fri Jun 30 2017 Tomas Lestach <tlestach@redhat.com> 2.0.2-17
 - Reverts: bz 1415742 - rhn-search traceback - immediateTrigger-server exists with certain identification" (michael.mraka@redhat.com)
 
