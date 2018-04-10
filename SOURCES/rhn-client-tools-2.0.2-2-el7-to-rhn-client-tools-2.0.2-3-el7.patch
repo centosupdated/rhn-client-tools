@@ -1,0 +1,35 @@
+diff --git a/rhn-client-tools.spec b/rhn-client-tools.spec
+index 7c9d1a9..c167efd 100644
+--- a/rhn-client-tools.spec
++++ b/rhn-client-tools.spec
+@@ -5,7 +5,7 @@ Source0: https://fedorahosted.org/releases/s/p/spacewalk/%{name}-%{version}.tar.
+ URL:     https://fedorahosted.org/spacewalk
+ Name: rhn-client-tools
+ Version: 2.0.2
+-Release: 2%{?dist}
++Release: 3%{?dist}
+ BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
+ BuildArch: noarch
+ %if 0%{?suse_version}
+@@ -361,6 +361,9 @@ make -f Makefile.rhn-client-tools test
+ %endif
+ 
+ %changelog
++* Thu Dec 12 2013 Milan Zazrivec <mzazrivec@redhat.com> 2.0.2-3
++- Resolves: #1040527 - change registration icon name
++
+ * Thu Dec 12 2013 Milan Zazrivec <mzazrivec@redhat.com> 2.0.2-2
+ - Related: #1038694 - remove text from registration screen
+ - Resolves: #1038694 - new error icon in gnome
+diff --git a/rhn_register.desktop.in b/rhn_register.desktop.in
+index f12e957..4ce8863 100644
+--- a/rhn_register.desktop.in
++++ b/rhn_register.desktop.in
+@@ -1,6 +1,6 @@
+ [Desktop Entry]
+ Encoding=UTF-8
+-_Name=RHN Registration
++_Name=Satellite Registration
+ _GenericName=Register for software updates from Spacewalk/Red Hat Satellite/Red Hat Network Classic
+ _Comment=Register to Spacewalk/Red Hat Satellite/Red Hat Network Classic.
+ Exec=rhn_register
