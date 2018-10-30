@@ -1,5 +1,5 @@
 diff --git a/data/Makefile b/data/Makefile
-index 597b6ad..b33fd12 100644
+index 597b6ad95b..b33fd12bed 100644
 --- a/data/Makefile
 +++ b/data/Makefile
 @@ -84,6 +84,11 @@ else
@@ -15,7 +15,7 @@ index 597b6ad..b33fd12 100644
  	sed -i -e "s|@@logo@@|$(LOGO)|g" \
  		$(RHNSHARE_DIR)/up2date_client/*glade
 diff --git a/data/rh_register.glade b/data/rh_register.glade
-index e85f884..370d27c 100644
+index e85f8846de..370d27ce4d 100644
 --- a/data/rh_register.glade
 +++ b/data/rh_register.glade
 @@ -87,10 +87,7 @@
@@ -43,7 +43,7 @@ index e85f884..370d27c 100644
  	      <property name="use_markup">True</property>
  	      <property name="justify">GTK_JUSTIFY_LEFT</property>
 diff --git a/po/aln.po b/po/aln.po
-index af7aaf4..bdae0d3 100644
+index af7aaf4a71..bdae0d336b 100644
 --- a/po/aln.po
 +++ b/po/aln.po
 @@ -1495,12 +1495,7 @@ msgid ""
@@ -76,7 +76,7 @@ index af7aaf4..bdae0d3 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/ar.po b/po/ar.po
-index 3c6361b..7556c2f 100644
+index 3c6361b2ca..7556c2fb40 100644
 --- a/po/ar.po
 +++ b/po/ar.po
 @@ -1522,12 +1522,7 @@ msgid ""
@@ -109,7 +109,7 @@ index 3c6361b..7556c2f 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/as.po b/po/as.po
-index 478ed4c..f86e388 100644
+index 478ed4cb3d..f86e38880d 100644
 --- a/po/as.po
 +++ b/po/as.po
 @@ -1697,23 +1697,13 @@ msgid ""
@@ -154,7 +154,7 @@ index 478ed4c..f86e388 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/ast.po b/po/ast.po
-index c025ad9..da702e3 100644
+index c025ad9d85..da702e35a0 100644
 --- a/po/ast.po
 +++ b/po/ast.po
 @@ -1496,12 +1496,7 @@ msgid ""
@@ -187,7 +187,7 @@ index c025ad9..da702e3 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/bg.po b/po/bg.po
-index b11406b..ed4f5d6 100644
+index b11406bb83..ed4f5d6e47 100644
 --- a/po/bg.po
 +++ b/po/bg.po
 @@ -1668,12 +1668,7 @@ msgid ""
@@ -220,7 +220,7 @@ index b11406b..ed4f5d6 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/bn.po b/po/bn.po
-index af90e66..3da7ff2 100644
+index af90e66ecb..3da7ff2a22 100644
 --- a/po/bn.po
 +++ b/po/bn.po
 @@ -1576,12 +1576,7 @@ msgid ""
@@ -253,7 +253,7 @@ index af90e66..3da7ff2 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/bn_BD.po b/po/bn_BD.po
-index 046a185..457d921 100644
+index 046a1852c6..457d921b1a 100644
 --- a/po/bn_BD.po
 +++ b/po/bn_BD.po
 @@ -1495,12 +1495,7 @@ msgid ""
@@ -286,7 +286,7 @@ index 046a185..457d921 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/bn_IN.po b/po/bn_IN.po
-index 5706260..64fd938 100644
+index 5706260e8b..64fd938ac0 100644
 --- a/po/bn_IN.po
 +++ b/po/bn_IN.po
 @@ -1710,23 +1710,13 @@ msgid ""
@@ -331,7 +331,7 @@ index 5706260..64fd938 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/bs.po b/po/bs.po
-index 8b61753..dbbb0c9 100644
+index 8b6175393f..dbbb0c941b 100644
 --- a/po/bs.po
 +++ b/po/bs.po
 @@ -1497,12 +1497,7 @@ msgid ""
@@ -364,7 +364,7 @@ index 8b61753..dbbb0c9 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/ca.po b/po/ca.po
-index 5a1972a..0f5e0a2 100644
+index 5a1972ab8d..0f5e0a2f74 100644
 --- a/po/ca.po
 +++ b/po/ca.po
 @@ -1539,12 +1539,7 @@ msgid ""
@@ -397,7 +397,7 @@ index 5a1972a..0f5e0a2 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/cs.po b/po/cs.po
-index e6f15b4..04041af 100644
+index e6f15b4535..04041aff1f 100644
 --- a/po/cs.po
 +++ b/po/cs.po
 @@ -1591,12 +1591,7 @@ msgid ""
@@ -430,7 +430,7 @@ index e6f15b4..04041af 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/cy.po b/po/cy.po
-index f197993..c3cdcd8 100644
+index f197993709..c3cdcd87f2 100644
 --- a/po/cy.po
 +++ b/po/cy.po
 @@ -1526,12 +1526,7 @@ msgid ""
@@ -463,7 +463,7 @@ index f197993..c3cdcd8 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/da.po b/po/da.po
-index c40cc3b..522b1ce 100644
+index c40cc3beee..522b1cea59 100644
 --- a/po/da.po
 +++ b/po/da.po
 @@ -1533,12 +1533,7 @@ msgid ""
@@ -496,7 +496,7 @@ index c40cc3b..522b1ce 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/de.po b/po/de.po
-index e2fa697..ebb01b3 100644
+index e2fa697045..ebb01b3d72 100644
 --- a/po/de.po
 +++ b/po/de.po
 @@ -1762,23 +1762,14 @@ msgid ""
@@ -541,7 +541,7 @@ index e2fa697..ebb01b3 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/el.po b/po/el.po
-index 2d58b25..7e59e44 100644
+index 2d58b2549b..7e59e4435f 100644
 --- a/po/el.po
 +++ b/po/el.po
 @@ -1504,12 +1504,7 @@ msgid ""
@@ -574,7 +574,7 @@ index 2d58b25..7e59e44 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/en_GB.po b/po/en_GB.po
-index 3b11400..62f2758 100644
+index 3b1140060c..62f275812c 100644
 --- a/po/en_GB.po
 +++ b/po/en_GB.po
 @@ -1497,12 +1497,7 @@ msgid ""
@@ -607,7 +607,7 @@ index 3b11400..62f2758 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/es.po b/po/es.po
-index 3d1530e..b0e8bc9 100644
+index 3d1530eeb6..b0e8bc9419 100644
 --- a/po/es.po
 +++ b/po/es.po
 @@ -1784,23 +1784,14 @@ msgid ""
@@ -658,7 +658,7 @@ index 3d1530e..b0e8bc9 100644
  #: ../data/rh_register.glade.h:100
  msgid "Proxy Configuration"
 diff --git a/po/et.po b/po/et.po
-index 4cbb993b..67e8665 100644
+index 4cbb993beb..67e8665c8a 100644
 --- a/po/et.po
 +++ b/po/et.po
 @@ -1522,12 +1522,7 @@ msgid ""
@@ -691,7 +691,7 @@ index 4cbb993b..67e8665 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/eu.po b/po/eu.po
-index 7d708a7..7dc67cd 100644
+index 7d708a7d9a..7dc67cd056 100644
 --- a/po/eu.po
 +++ b/po/eu.po
 @@ -1497,12 +1497,7 @@ msgid ""
@@ -724,7 +724,7 @@ index 7d708a7..7dc67cd 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/fa.po b/po/fa.po
-index 7f0722f..1d2abea 100644
+index 7f0722f5a7..1d2abead51 100644
 --- a/po/fa.po
 +++ b/po/fa.po
 @@ -1497,12 +1497,7 @@ msgid ""
@@ -757,7 +757,7 @@ index 7f0722f..1d2abea 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/fa_IR.po b/po/fa_IR.po
-index ddbe304..46b59fd 100644
+index ddbe304683..46b59fd1e2 100644
 --- a/po/fa_IR.po
 +++ b/po/fa_IR.po
 @@ -1495,12 +1495,7 @@ msgid ""
@@ -790,7 +790,7 @@ index ddbe304..46b59fd 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/fi.po b/po/fi.po
-index 9d7d013..98369cb 100644
+index 9d7d013959..98369cbe1a 100644
 --- a/po/fi.po
 +++ b/po/fi.po
 @@ -1535,12 +1535,7 @@ msgid ""
@@ -823,7 +823,7 @@ index 9d7d013..98369cb 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/fr.po b/po/fr.po
-index 860b7ee..ab8be41 100644
+index 860b7ee95c..ab8be415a9 100644
 --- a/po/fr.po
 +++ b/po/fr.po
 @@ -1762,25 +1762,14 @@ msgid ""
@@ -870,7 +870,7 @@ index 860b7ee..ab8be41 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/gu.po b/po/gu.po
-index 1016567..acc6b97 100644
+index 101656702a..acc6b97300 100644
 --- a/po/gu.po
 +++ b/po/gu.po
 @@ -1674,23 +1674,13 @@ msgid ""
@@ -915,7 +915,7 @@ index 1016567..acc6b97 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/he.po b/po/he.po
-index 10c8b9f..fd3e20f 100644
+index 10c8b9f889..fd3e20f86e 100644
 --- a/po/he.po
 +++ b/po/he.po
 @@ -1496,12 +1496,7 @@ msgid ""
@@ -948,7 +948,7 @@ index 10c8b9f..fd3e20f 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/hi.po b/po/hi.po
-index 92412ae..2906f5d 100644
+index 92412ae40a..2906f5ddbc 100644
 --- a/po/hi.po
 +++ b/po/hi.po
 @@ -1672,20 +1672,14 @@ msgid ""
@@ -991,7 +991,7 @@ index 92412ae..2906f5d 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/hr.po b/po/hr.po
-index a23b45c..215452f 100644
+index a23b45c8c6..215452fdbd 100644
 --- a/po/hr.po
 +++ b/po/hr.po
 @@ -1648,12 +1648,7 @@ msgid ""
@@ -1024,7 +1024,7 @@ index a23b45c..215452f 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/hu.po b/po/hu.po
-index fb1cc42..5674938 100644
+index fb1cc420a3..5674938e2d 100644
 --- a/po/hu.po
 +++ b/po/hu.po
 @@ -1540,12 +1540,7 @@ msgid ""
@@ -1057,7 +1057,7 @@ index fb1cc42..5674938 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/hy.po b/po/hy.po
-index 7df28c3..7655d0c 100644
+index 7df28c37f7..7655d0cb14 100644
 --- a/po/hy.po
 +++ b/po/hy.po
 @@ -1495,12 +1495,7 @@ msgid ""
@@ -1090,7 +1090,7 @@ index 7df28c3..7655d0c 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/id.po b/po/id.po
-index 4448b87..e918f70 100644
+index 4448b87153..e918f70f94 100644
 --- a/po/id.po
 +++ b/po/id.po
 @@ -1499,12 +1499,7 @@ msgid ""
@@ -1123,7 +1123,7 @@ index 4448b87..e918f70 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/is.po b/po/is.po
-index 9fc4831..ef88a98 100644
+index 9fc48312fe..ef88a98f7f 100644
 --- a/po/is.po
 +++ b/po/is.po
 @@ -1527,12 +1527,7 @@ msgid ""
@@ -1156,7 +1156,7 @@ index 9fc4831..ef88a98 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/it.po b/po/it.po
-index 7620209..059ac59 100644
+index 7620209127..059ac59254 100644
 --- a/po/it.po
 +++ b/po/it.po
 @@ -1757,24 +1757,14 @@ msgid ""
@@ -1202,7 +1202,7 @@ index 7620209..059ac59 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/ja.po b/po/ja.po
-index 2b60838..9fe5530 100644
+index 2b60838972..9fe5530874 100644
 --- a/po/ja.po
 +++ b/po/ja.po
 @@ -1714,23 +1714,13 @@ msgid ""
@@ -1247,7 +1247,7 @@ index 2b60838..9fe5530 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/ja_JP.po b/po/ja_JP.po
-index a089a76..a3a7a75 100644
+index a089a769ca..a3a7a75bba 100644
 --- a/po/ja_JP.po
 +++ b/po/ja_JP.po
 @@ -1495,12 +1495,7 @@ msgid ""
@@ -1280,7 +1280,7 @@ index a089a76..a3a7a75 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/ka.po b/po/ka.po
-index 4affe22..9c29b1d 100644
+index 4affe22493..9c29b1d888 100644
 --- a/po/ka.po
 +++ b/po/ka.po
 @@ -1503,12 +1503,7 @@ msgid ""
@@ -1313,7 +1313,7 @@ index 4affe22..9c29b1d 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/kn.po b/po/kn.po
-index e36a581..86296fb 100644
+index e36a5818ef..86296fb946 100644
 --- a/po/kn.po
 +++ b/po/kn.po
 @@ -1708,23 +1708,13 @@ msgid ""
@@ -1358,7 +1358,7 @@ index e36a581..86296fb 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/ko.po b/po/ko.po
-index 7aaca32..3a02f4b 100644
+index 7aaca32038..3a02f4b719 100644
 --- a/po/ko.po
 +++ b/po/ko.po
 @@ -1688,22 +1688,13 @@ msgid ""
@@ -1402,7 +1402,7 @@ index 7aaca32..3a02f4b 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/ku.po b/po/ku.po
-index 1721575..c6fc914 100644
+index 1721575da5..c6fc9148b3 100644
 --- a/po/ku.po
 +++ b/po/ku.po
 @@ -1495,12 +1495,7 @@ msgid ""
@@ -1435,7 +1435,7 @@ index 1721575..c6fc914 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/lo.po b/po/lo.po
-index 6666451..5d6cc85 100644
+index 66664516f4..5d6cc85d7f 100644
 --- a/po/lo.po
 +++ b/po/lo.po
 @@ -1495,12 +1495,7 @@ msgid ""
@@ -1468,7 +1468,7 @@ index 6666451..5d6cc85 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/lt.po b/po/lt.po
-index 656ae69..eea5c79 100644
+index 656ae69064..eea5c79bcf 100644
 --- a/po/lt.po
 +++ b/po/lt.po
 @@ -1858,13 +1858,7 @@ msgstr ""
@@ -1487,7 +1487,7 @@ index 656ae69..eea5c79 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/lv.po b/po/lv.po
-index ca1b0da..baf5f51 100644
+index ca1b0da8c0..baf5f51489 100644
 --- a/po/lv.po
 +++ b/po/lv.po
 @@ -1859,13 +1859,7 @@ msgstr ""
@@ -1506,7 +1506,7 @@ index ca1b0da..baf5f51 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/mk.po b/po/mk.po
-index 66d9e8d..ae8690a 100644
+index 66d9e8d633..ae8690a744 100644
 --- a/po/mk.po
 +++ b/po/mk.po
 @@ -1534,12 +1534,7 @@ msgid ""
@@ -1539,7 +1539,7 @@ index 66d9e8d..ae8690a 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/ml.po b/po/ml.po
-index 02eaaae..e100139 100644
+index 02eaaae443..e100139f2d 100644
 --- a/po/ml.po
 +++ b/po/ml.po
 @@ -1684,23 +1684,13 @@ msgid ""
@@ -1584,7 +1584,7 @@ index 02eaaae..e100139 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/mr.po b/po/mr.po
-index 2058e80..21b4c98 100644
+index 2058e80613..21b4c98cc9 100644
 --- a/po/mr.po
 +++ b/po/mr.po
 @@ -1674,22 +1674,12 @@ msgid ""
@@ -1628,7 +1628,7 @@ index 2058e80..21b4c98 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/ms.po b/po/ms.po
-index 5398b42..2f3b849 100644
+index 5398b425d1..2f3b8499fa 100644
 --- a/po/ms.po
 +++ b/po/ms.po
 @@ -1505,12 +1505,7 @@ msgid ""
@@ -1661,7 +1661,7 @@ index 5398b42..2f3b849 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/my.po b/po/my.po
-index c7a8df9..d864331 100644
+index c7a8df956a..d8643317ac 100644
 --- a/po/my.po
 +++ b/po/my.po
 @@ -1495,12 +1495,7 @@ msgid ""
@@ -1694,7 +1694,7 @@ index c7a8df9..d864331 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/nb.po b/po/nb.po
-index d90ada0..2426809 100644
+index d90ada0691..2426809152 100644
 --- a/po/nb.po
 +++ b/po/nb.po
 @@ -1531,12 +1531,7 @@ msgid ""
@@ -1727,7 +1727,7 @@ index d90ada0..2426809 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/nl.po b/po/nl.po
-index 6d8b5c7..51beaa1 100644
+index 6d8b5c7ec5..51beaa1d08 100644
 --- a/po/nl.po
 +++ b/po/nl.po
 @@ -1568,12 +1568,7 @@ msgid ""
@@ -1760,7 +1760,7 @@ index 6d8b5c7..51beaa1 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/nn.po b/po/nn.po
-index f2826ba..82da2a6 100644
+index f2826bab48..82da2a60f1 100644
 --- a/po/nn.po
 +++ b/po/nn.po
 @@ -1495,12 +1495,7 @@ msgid ""
@@ -1793,7 +1793,7 @@ index f2826ba..82da2a6 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/no.po b/po/no.po
-index 9fdc547..dd09c0f 100644
+index 9fdc547e63..dd09c0fcf6 100644
 --- a/po/no.po
 +++ b/po/no.po
 @@ -1528,12 +1528,7 @@ msgid ""
@@ -1826,7 +1826,7 @@ index 9fdc547..dd09c0f 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/or.po b/po/or.po
-index a560e46..5da87af 100644
+index a560e46c78..5da87afe99 100644
 --- a/po/or.po
 +++ b/po/or.po
 @@ -1680,23 +1680,13 @@ msgid ""
@@ -1871,7 +1871,7 @@ index a560e46..5da87af 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/pa.po b/po/pa.po
-index 959201c..8a0d16a 100644
+index 959201c5c3..8a0d16a075 100644
 --- a/po/pa.po
 +++ b/po/pa.po
 @@ -1668,23 +1668,13 @@ msgid ""
@@ -1916,7 +1916,7 @@ index 959201c..8a0d16a 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/pl.po b/po/pl.po
-index b4ec337..17156e5 100644
+index b4ec3372c5..17156e5f54 100644
 --- a/po/pl.po
 +++ b/po/pl.po
 @@ -1534,12 +1534,7 @@ msgid ""
@@ -1949,7 +1949,7 @@ index b4ec337..17156e5 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/pt.po b/po/pt.po
-index ae4abc4..242b2c3 100644
+index ae4abc4cb4..242b2c3e30 100644
 --- a/po/pt.po
 +++ b/po/pt.po
 @@ -1642,12 +1642,7 @@ msgid ""
@@ -1982,7 +1982,7 @@ index ae4abc4..242b2c3 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/pt_BR.po b/po/pt_BR.po
-index 8820974..ae7bd6f 100644
+index 8820974055..ae7bd6f692 100644
 --- a/po/pt_BR.po
 +++ b/po/pt_BR.po
 @@ -1730,24 +1730,14 @@ msgid ""
@@ -2028,7 +2028,7 @@ index 8820974..ae7bd6f 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/ro.po b/po/ro.po
-index d194e63..5b3d67b 100644
+index d194e6345b..5b3d67b090 100644
 --- a/po/ro.po
 +++ b/po/ro.po
 @@ -1504,12 +1504,7 @@ msgid ""
@@ -2061,7 +2061,7 @@ index d194e63..5b3d67b 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/ru.po b/po/ru.po
-index cc31440..da14e03 100644
+index cc314403ab..da14e03915 100644
 --- a/po/ru.po
 +++ b/po/ru.po
 @@ -1702,23 +1702,13 @@ msgid ""
@@ -2106,7 +2106,7 @@ index cc31440..da14e03 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/si.po b/po/si.po
-index 3c699c4..42bbd21 100644
+index 3c699c4848..42bbd21226 100644
 --- a/po/si.po
 +++ b/po/si.po
 @@ -1623,12 +1623,7 @@ msgid ""
@@ -2139,7 +2139,7 @@ index 3c699c4..42bbd21 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/sk.po b/po/sk.po
-index b0c3f63..aeb60a5 100644
+index b0c3f63f87..aeb60a560b 100644
 --- a/po/sk.po
 +++ b/po/sk.po
 @@ -1529,12 +1529,7 @@ msgid ""
@@ -2172,7 +2172,7 @@ index b0c3f63..aeb60a5 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/sl.po b/po/sl.po
-index 4a8dc18..61abe3c 100644
+index 4a8dc18b81..61abe3cfe0 100644
 --- a/po/sl.po
 +++ b/po/sl.po
 @@ -1521,12 +1521,7 @@ msgid ""
@@ -2205,7 +2205,7 @@ index 4a8dc18..61abe3c 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/sq.po b/po/sq.po
-index 14d5ddc..60cbd4e 100644
+index 14d5ddc4cf..60cbd4e8b6 100644
 --- a/po/sq.po
 +++ b/po/sq.po
 @@ -1496,12 +1496,7 @@ msgid ""
@@ -2238,7 +2238,7 @@ index 14d5ddc..60cbd4e 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/sr.po b/po/sr.po
-index 053f0d7..b8e8bad 100644
+index 053f0d76bf..b8e8bade60 100644
 --- a/po/sr.po
 +++ b/po/sr.po
 @@ -1521,12 +1521,7 @@ msgid ""
@@ -2271,7 +2271,7 @@ index 053f0d7..b8e8bad 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/sr@Latn.po b/po/sr@Latn.po
-index 027ecc7..eb2ab2d 100644
+index 027ecc7533..eb2ab2d289 100644
 --- a/po/sr@Latn.po
 +++ b/po/sr@Latn.po
 @@ -1496,12 +1496,7 @@ msgid ""
@@ -2304,7 +2304,7 @@ index 027ecc7..eb2ab2d 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/sv.po b/po/sv.po
-index 9c4d7c7..2cc4e89 100644
+index 9c4d7c7a71..2cc4e89fe0 100644
 --- a/po/sv.po
 +++ b/po/sv.po
 @@ -1712,12 +1712,7 @@ msgid ""
@@ -2337,7 +2337,7 @@ index 9c4d7c7..2cc4e89 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/ta.po b/po/ta.po
-index 41e4c7d..cbbd8b9 100644
+index 41e4c7d106..cbbd8b99bd 100644
 --- a/po/ta.po
 +++ b/po/ta.po
 @@ -1687,24 +1687,14 @@ msgid ""
@@ -2383,7 +2383,7 @@ index 41e4c7d..cbbd8b9 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/te.po b/po/te.po
-index c9c6d01..b20f1e2 100644
+index c9c6d01258..b20f1e2ec0 100644
 --- a/po/te.po
 +++ b/po/te.po
 @@ -1663,23 +1663,13 @@ msgid ""
@@ -2428,7 +2428,7 @@ index c9c6d01..b20f1e2 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/tg.po b/po/tg.po
-index 9163563..5e45419 100644
+index 9163563415..5e454199e9 100644
 --- a/po/tg.po
 +++ b/po/tg.po
 @@ -1495,12 +1495,7 @@ msgid ""
@@ -2461,7 +2461,7 @@ index 9163563..5e45419 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/tr.po b/po/tr.po
-index 0887d38..023914b 100644
+index 0887d38921..023914b85c 100644
 --- a/po/tr.po
 +++ b/po/tr.po
 @@ -1532,12 +1532,7 @@ msgid ""
@@ -2494,7 +2494,7 @@ index 0887d38..023914b 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/uk.po b/po/uk.po
-index 7377e62..bef93b7 100644
+index 7377e623e7..bef93b7714 100644
 --- a/po/uk.po
 +++ b/po/uk.po
 @@ -1753,19 +1753,12 @@ msgid ""
@@ -2546,7 +2546,7 @@ index 7377e62..bef93b7 100644
  #: ../data/rh_register.glade.h:100
  msgid "Proxy Configuration"
 diff --git a/po/ur.po b/po/ur.po
-index 2627951..f27b707 100644
+index 26279514f9..f27b707846 100644
 --- a/po/ur.po
 +++ b/po/ur.po
 @@ -1496,12 +1496,7 @@ msgid ""
@@ -2579,7 +2579,7 @@ index 2627951..f27b707 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/vi.po b/po/vi.po
-index 2923a80..476d696 100644
+index 2923a80f1d..476d696679 100644
 --- a/po/vi.po
 +++ b/po/vi.po
 @@ -1496,12 +1496,7 @@ msgid ""
@@ -2612,7 +2612,7 @@ index 2923a80..476d696 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/zh_CN.GB2312.po b/po/zh_CN.GB2312.po
-index 15102d9..bd6cb4c 100644
+index 15102d9bb6..bd6cb4c3e1 100644
 --- a/po/zh_CN.GB2312.po
 +++ b/po/zh_CN.GB2312.po
 @@ -1498,12 +1498,7 @@ msgid ""
@@ -2645,7 +2645,7 @@ index 15102d9..bd6cb4c 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/zh_CN.po b/po/zh_CN.po
-index 3bdfbc1..853d404 100644
+index 3bdfbc1da1..853d404d51 100644
 --- a/po/zh_CN.po
 +++ b/po/zh_CN.po
 @@ -1627,21 +1627,13 @@ msgid ""
@@ -2688,7 +2688,7 @@ index 3bdfbc1..853d404 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/zh_TW.Big5.po b/po/zh_TW.Big5.po
-index 0594b7d..df652aa 100644
+index 0594b7d345..df652aa541 100644
 --- a/po/zh_TW.Big5.po
 +++ b/po/zh_TW.Big5.po
 @@ -1568,12 +1568,7 @@ msgid ""
@@ -2721,7 +2721,7 @@ index 0594b7d..df652aa 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/po/zh_TW.po b/po/zh_TW.po
-index 79d2e22..dd630e1 100644
+index 79d2e2279e..dd630e19ff 100644
 --- a/po/zh_TW.po
 +++ b/po/zh_TW.po
 @@ -1629,20 +1629,12 @@ msgid ""
@@ -2763,7 +2763,7 @@ index 79d2e22..dd630e1 100644
  
  #: ../data/rh_register.glade.h:100
 diff --git a/rhn-client-tools.spec b/rhn-client-tools.spec
-index b6f316f..7c9d1a9 100644
+index b6f316f19b..7c9d1a974b 100644
 --- a/rhn-client-tools.spec
 +++ b/rhn-client-tools.spec
 @@ -5,7 +5,7 @@ Source0: https://fedorahosted.org/releases/s/p/spacewalk/%{name}-%{version}.tar.

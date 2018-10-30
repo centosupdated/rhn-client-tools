@@ -1,5 +1,5 @@
 diff --git a/man/en/rhnreg_ks.8 b/man/en/rhnreg_ks.8
-index 0839467..bf86eda 100644
+index 0839467d31..bf86eda910 100644
 --- a/man/en/rhnreg_ks.8
 +++ b/man/en/rhnreg_ks.8
 @@ -37,6 +37,9 @@ the system in Red Hat Satellite
@@ -34,7 +34,7 @@ index 0839467..bf86eda 100644
  Show a help message and exit.
  
 diff --git a/rhn-client-tools.spec b/rhn-client-tools.spec
-index 85a029d..a01d876 100644
+index 85a029d318..a01d876e48 100644
 --- a/rhn-client-tools.spec
 +++ b/rhn-client-tools.spec
 @@ -5,7 +5,7 @@ Source0: https://fedorahosted.org/releases/s/p/spacewalk/%{name}-%{version}.tar.
