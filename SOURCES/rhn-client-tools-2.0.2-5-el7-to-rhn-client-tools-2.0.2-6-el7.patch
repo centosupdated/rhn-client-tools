@@ -1,5 +1,5 @@
 diff --git a/rhn-client-tools.spec b/rhn-client-tools.spec
-index 6beeb98..e9eab86 100644
+index 6beeb98d97..e9eab86d7f 100644
 --- a/rhn-client-tools.spec
 +++ b/rhn-client-tools.spec
 @@ -5,7 +5,7 @@ Source0: https://fedorahosted.org/releases/s/p/spacewalk/%{name}-%{version}.tar.
@@ -22,7 +22,7 @@ index 6beeb98..e9eab86 100644
  - Resolves: #1060240 - new information icon in gnome3
  
 diff --git a/src/up2date_client/config.py b/src/up2date_client/config.py
-index 4c5c464..2e2e3bb 100644
+index 4c5c46468e..2e2e3bbaaa 100644
 --- a/src/up2date_client/config.py
 +++ b/src/up2date_client/config.py
 @@ -13,6 +13,7 @@ up2date agent to hold config info.

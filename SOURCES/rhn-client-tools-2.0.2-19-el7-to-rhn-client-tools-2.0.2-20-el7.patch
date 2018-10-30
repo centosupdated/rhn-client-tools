@@ -1,5 +1,5 @@
 diff --git a/rhn-client-tools.spec b/rhn-client-tools.spec
-index c78d864..4288a24 100644
+index c78d864687..4288a2497f 100644
 --- a/rhn-client-tools.spec
 +++ b/rhn-client-tools.spec
 @@ -1,11 +1,11 @@

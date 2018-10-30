@@ -1,5 +1,5 @@
 diff --git a/po/de.po b/po/de.po
-index ebb01b3..5a3b043 100644
+index ebb01b3d72..5a3b043c20 100644
 --- a/po/de.po
 +++ b/po/de.po
 @@ -1,7 +1,7 @@
@@ -2326,7 +2326,7 @@ index ebb01b3..5a3b043 100644
 +"Registrieren Sie sich bei Spacewalk/Red Hat Satellite/Red Hat Network "
 +"Classic."
 diff --git a/po/es.po b/po/es.po
-index b0e8bc9..29547ff 100644
+index b0e8bc9419..29547fff09 100644
 --- a/po/es.po
 +++ b/po/es.po
 @@ -1,7 +1,7 @@
@@ -4389,7 +4389,7 @@ index b0e8bc9..29547ff 100644
 -#~ msgstr ""
 -#~ "Por favor verifique el valor de sslCACert en /etc/sysconfig/rhn/up2date"
 diff --git a/po/fr.po b/po/fr.po
-index ab8be41..131124a 100644
+index ab8be415a9..131124a032 100644
 --- a/po/fr.po
 +++ b/po/fr.po
 @@ -1,7 +1,7 @@
@@ -6758,7 +6758,7 @@ index ab8be41..131124a 100644
 +"Inscrivez votre système à Spacewalk/Red Hat Satellite/Red Hat Network "
 +"Classic."
 diff --git a/po/it.po b/po/it.po
-index 059ac59..a0f427c 100644
+index 059ac59254..a0f427ccfd 100644
 --- a/po/it.po
 +++ b/po/it.po
 @@ -1,26 +1,29 @@
@@ -9040,7 +9040,7 @@ index 059ac59..a0f427c 100644
 -#~ "up2date"
 +msgstr "Registrazione a Spacewalk/Red Hat Satellite/Red Hat Network Classic."
 diff --git a/po/ja.po b/po/ja.po
-index 9fe5530..4ae938e 100644
+index 9fe5530874..4ae938e962 100644
 --- a/po/ja.po
 +++ b/po/ja.po
 @@ -1,7 +1,7 @@
@@ -11454,7 +11454,7 @@ index 9fe5530..4ae938e 100644
 -#~ msgstr "/etc/sysconfig/rhn/up2date の sslCACert の値を確認してください。"
 +msgstr "Spacewalk/Red Hat Satellite/Red Hat Network Classic に登録する"
 diff --git a/po/ko.po b/po/ko.po
-index 3a02f4b..d00887c 100644
+index 3a02f4b719..d00887c5fd 100644
 --- a/po/ko.po
 +++ b/po/ko.po
 @@ -1,27 +1,30 @@
@@ -13881,7 +13881,7 @@ index 3a02f4b..d00887c 100644
 -#~ "/etc/sysconfig/rhn/up2date에서 sslCA 인증서의 값을 확인하시기 바랍니다"
 +msgstr "Spacewalk/Red Hat Satellite/Red Hat Network Classic에 등록합니다."
 diff --git a/po/pt_BR.po b/po/pt_BR.po
-index ae7bd6f..6265daf 100644
+index ae7bd6f692..6265dafae5 100644
 --- a/po/pt_BR.po
 +++ b/po/pt_BR.po
 @@ -1,7 +1,7 @@
@@ -16073,7 +16073,7 @@ index ae7bd6f..6265daf 100644
 -#~ "Por favor verifique o valor de sslCACert em /etc/sysconfig/rhn/up2date"
 +msgstr "Registrar no Spacewalk/Satellite/Red Hat Network Classic. "
 diff --git a/po/ru.po b/po/ru.po
-index da14e03..54b1cab 100644
+index da14e03915..54b1cabded 100644
 --- a/po/ru.po
 +++ b/po/ru.po
 @@ -1,7 +1,7 @@
@@ -18300,7 +18300,7 @@ index da14e03..54b1cab 100644
 -#~ msgstr "Проверьте значение sslCACert в /etc/sysconfig/rhn/up2date"
 +msgstr "Регистрация в Spacewalk/Red Hat Satellite/Red Hat Network Classic."
 diff --git a/po/zh_CN.po b/po/zh_CN.po
-index 853d404..0658fb6 100644
+index 853d404d51..0658fb6fa9 100644
 --- a/po/zh_CN.po
 +++ b/po/zh_CN.po
 @@ -1,7 +1,7 @@
@@ -20426,7 +20426,7 @@ index 853d404..0658fb6 100644
 -#~ msgstr "请验证 /etc/sysconfig/rhn/up2date 中的 sslCACert 值"
 +msgstr "在 Spacewalk/Red Hat Satellite/Red Hat Network Classic 注册。"
 diff --git a/po/zh_TW.po b/po/zh_TW.po
-index dd630e1..3864ff0 100644
+index dd630e19ff..3864ff0fd7 100644
 --- a/po/zh_TW.po
 +++ b/po/zh_TW.po
 @@ -1,7 +1,7 @@
@@ -22209,7 +22209,7 @@ index dd630e1..3864ff0 100644
 -#~ msgid "Please verify the value of sslCACert in /etc/sysconfig/rhn/up2date"
 -#~ msgstr "請驗證 /etc/sysconfig/rhn/up2date 的 sslCACert 值"
 diff --git a/rhn-client-tools.spec b/rhn-client-tools.spec
-index 96e264f..4197d2f 100644
+index 96e264f853..4197d2ffde 100644
 --- a/rhn-client-tools.spec
 +++ b/rhn-client-tools.spec
 @@ -5,7 +5,7 @@ Source0: https://fedorahosted.org/releases/s/p/spacewalk/%{name}-%{version}.tar.

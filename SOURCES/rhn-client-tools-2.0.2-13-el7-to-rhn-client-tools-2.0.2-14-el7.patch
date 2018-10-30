@@ -1,5 +1,5 @@
 diff --git a/rhn-client-tools.spec b/rhn-client-tools.spec
-index fa85424..f5d82ff 100644
+index fa85424c17..f5d82ff27f 100644
 --- a/rhn-client-tools.spec
 +++ b/rhn-client-tools.spec
 @@ -5,7 +5,7 @@ Source0: https://fedorahosted.org/releases/s/p/spacewalk/%{name}-%{version}.tar.

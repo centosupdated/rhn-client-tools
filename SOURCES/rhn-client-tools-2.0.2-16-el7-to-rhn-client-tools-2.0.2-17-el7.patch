@@ -1,5 +1,5 @@
 diff --git a/rhn-client-tools.spec b/rhn-client-tools.spec
-index c556226..85a029d 100644
+index c556226307..85a029d318 100644
 --- a/rhn-client-tools.spec
 +++ b/rhn-client-tools.spec
 @@ -5,7 +5,7 @@ Source0: https://fedorahosted.org/releases/s/p/spacewalk/%{name}-%{version}.tar.
@@ -22,7 +22,7 @@ index c556226..85a029d 100644
  - Resolves: #1415742 - rhn-search traceback - immediateTrigger-server exists
    with certain identification1415742 - rhn-search traceback - immediateTrigger-
 diff --git a/src/up2date_client/up2dateUtils.py b/src/up2date_client/up2dateUtils.py
-index 0147610..1c9f40d 100644
+index 0147610412..1c9f40dbf0 100644
 --- a/src/up2date_client/up2dateUtils.py
 +++ b/src/up2date_client/up2dateUtils.py
 @@ -12,11 +12,6 @@ import up2dateErrors

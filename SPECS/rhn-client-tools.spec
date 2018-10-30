@@ -23,12 +23,17 @@ Patch17: rhn-client-tools-2.0.2-17-el7-to-rhn-client-tools-2.0.2-18-el7.patch
 Patch18: rhn-client-tools-2.0.2-18-el7-to-rhn-client-tools-2.0.2-19-el7.patch
 Patch19: rhn-client-tools-2.0.2-19-el7-to-rhn-client-tools-2.0.2-20-el7.patch
 Patch20: rhn-client-tools-2.0.2-20-el7-to-rhn-client-tools-2.0.2-21-el7.patch
+Patch21: rhn-client-tools-2.0.2-21-el7-to-rhn-client-tools-2.0.2-22-el7.patch
+Patch22: rhn-client-tools-2.0.2-22-el7-to-rhn-client-tools-2.0.2-23-el7.patch
+Patch23: rhn-client-tools-2.0.2-23-el7-to-rhn-client-tools-2.0.2-24-el7.patch
 URL:     https://github.com/spacewalkproject/spacewalk
 Name: rhn-client-tools
 Version: 2.0.2
-Release: 21%{?dist}
+Release: 24%{?dist}
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
-BuildArch: noarch
+#BuildArch: noarch
+# see BZ 1617942 for more info as Requires are written into RPM headers
+# there's no way how to do this dynamicaly based on arch, so splitting arches is the only option
 %if 0%{?suse_version}
 BuildRequires: update-desktop-files
 %endif
@@ -59,7 +64,9 @@ Requires: newt
 %if 0%{?fedora} || 0%{?rhel} > 5
 Requires: newt-python
 %endif
+%if %{_arch} != s390x && %{_arch} != s390
 Requires: python-dmidecode
+%endif
 %if 0%{?suse_version}
 Requires: zypper
 %else
@@ -172,6 +179,9 @@ registering a system with a Red Hat Satellite server.
 %patch18 -p1
 %patch19 -p1
 %patch20 -p1
+%patch21 -p1
+%patch22 -p1
+%patch23 -p1
 
 %build
 make -f Makefile.rhn-client-tools
@@ -403,6 +413,17 @@ make -f Makefile.rhn-client-tools test
 %endif
 
 %changelog
+* Thu Sep 06 2018 Tomas Kasparek <tkasparek@redhat.com> 2.0.2-24
+- Resolves: #1617942 - don't run dmi_warnings() if there's no dmidecode
+  (tkasparek@redhat.com)
+
+* Fri Aug 17 2018 Tomas Kasparek <tkasparek@redhat.com> 2.0.2-23
+- Resolves: #1617942 - split into arch package (tkasparek@redhat.com)
+
+* Thu Aug 16 2018 Tomas Kasparek <tkasparek@redhat.com> 2.0.2-22
+- Resolves: #1617942 - drop dmidecode dependency on s390x
+  (tkasparek@redhat.com)
+
 * Fri Dec 08 2017 Tomas Kasparek <tkasparek@redhat.com> 2.0.2-21
 - Resolves: #1430298 - fix warning: numeric expression expected (got ")
   (pstudeni@redhat.com)
