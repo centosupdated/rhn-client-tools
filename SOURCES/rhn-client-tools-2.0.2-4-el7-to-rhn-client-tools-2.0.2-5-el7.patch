@@ -1,0 +1,22 @@
+diff --git a/rhn-client-tools.spec b/rhn-client-tools.spec
+index 365ad8aa4f..6beeb98d97 100644
+--- a/rhn-client-tools.spec
++++ b/rhn-client-tools.spec
+@@ -5,7 +5,7 @@ Source0: https://fedorahosted.org/releases/s/p/spacewalk/%{name}-%{version}.tar.
+ URL:     https://fedorahosted.org/spacewalk
+ Name: rhn-client-tools
+ Version: 2.0.2
+-Release: 4%{?dist}
++Release: 5%{?dist}
+ BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
+ BuildArch: noarch
+ %if 0%{?suse_version}
+@@ -361,7 +361,7 @@ make -f Makefile.rhn-client-tools test
+ %endif
+ 
+ %changelog
+-* Mon Feb 03 2014 Milan Zazrivec <mzazrivec@redhat.com> 2.0.2-4
++* Mon Feb 03 2014 Milan Zazrivec <mzazrivec@redhat.com> 2.0.2-5
+ - Resolves: #1060240 - new information icon in gnome3
+ 
+ * Thu Dec 12 2013 Milan Zazrivec <mzazrivec@redhat.com> 2.0.2-3
